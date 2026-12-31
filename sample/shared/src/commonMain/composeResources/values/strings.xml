@@ -1,0 +1,11 @@
+<resources>
+    <string name="sample_title">Trapdoor Demo Host</string>
+    <string name="sample_subtitle">Trigger Ktor requests and inspect, mock, patch, or replay them before they reach your repository layer.</string>
+    <string name="sample_btn_live_profile">Fetch Profile</string>
+    <string name="sample_btn_items">Fetch Catalog</string>
+    <string name="sample_btn_checkout">Submit Checkout</string>
+    <string name="sample_btn_open_inspector">Open Trapdoor</string>
+    <string name="sample_result_label">Last Repository Response</string>
+    <string name="sample_result_idle">No request sent yet.</string>
+    <string name="sample_hint_shortcut">Desktop shortcut: Ctrl/Cmd + Shift + D</string>
+</resources>

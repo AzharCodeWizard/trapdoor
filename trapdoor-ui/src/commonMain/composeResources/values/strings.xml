@@ -1,0 +1,113 @@
+<resources>
+    <string name="trapdoor_title">Trapdoor</string>
+    <string name="trapdoor_cd_brand">Trapdoor inspector</string>
+    <string name="trapdoor_cd_close">Close Trapdoor</string>
+    <string name="trapdoor_cd_theme">Toggle dark theme</string>
+    <string name="trapdoor_cd_back">Back to traffic list</string>
+    <string name="trapdoor_cd_clear">Clear</string>
+    <string name="trapdoor_cd_search">Search</string>
+    <string name="trapdoor_cd_copy">Copy</string>
+    <string name="trapdoor_cd_delete">Delete</string>
+    <string name="trapdoor_cd_open_handle">Open Trapdoor inspector</string>
+    <string name="trapdoor_cd_add_rule">Add mock rule</string>
+    <string name="trapdoor_cd_pause">Pause or resume rule</string>
+
+    <string name="trapdoor_tab_traffic">Traffic</string>
+    <string name="trapdoor_tab_rules">Rules</string>
+    <string name="trapdoor_tab_cassettes">Cassettes</string>
+
+    <string name="trapdoor_mode_off">OFF</string>
+    <string name="trapdoor_mode_record">RECORD</string>
+    <string name="trapdoor_mode_mock_first">MOCK FIRST</string>
+    <string name="trapdoor_mode_mock_only">MOCK ONLY</string>
+
+    <string name="trapdoor_filter_all">All</string>
+    <string name="trapdoor_filter_live">Live</string>
+    <string name="trapdoor_filter_mocked">Mocked</string>
+    <string name="trapdoor_filter_patched">Patched</string>
+    <string name="trapdoor_filter_fault">Fault</string>
+    <string name="trapdoor_filter_errors">4xx/5xx</string>
+
+    <string name="trapdoor_search_traffic_hint">Filter by path, host, or method</string>
+    <string name="trapdoor_empty_traffic_title">No intercepted calls yet</string>
+    <string name="trapdoor_empty_traffic_body">Requests sent through TrapdoorKtorPlugin or TrapdoorOkHttpInterceptor appear here with latency, headers, and bodies.</string>
+    <string name="trapdoor_empty_filtered_title">No calls match your filter</string>
+    <string name="trapdoor_empty_filtered_body">Adjust the search query or source filter to view captured traffic.</string>
+
+    <string name="trapdoor_detail_overview">Overview</string>
+    <string name="trapdoor_detail_request">Request</string>
+    <string name="trapdoor_detail_response">Response</string>
+    <string name="trapdoor_action_live_to_mock">Live to Mock</string>
+    <string name="trapdoor_action_copy_curl">cURL</string>
+    <string name="trapdoor_action_copy_kotlin">Kotlin Rule</string>
+    <string name="trapdoor_action_copy_body">Copy Body</string>
+    <string name="trapdoor_action_copied">Copied to clipboard</string>
+    <string name="trapdoor_action_rule_created">Mock rule saved</string>
+    <string name="trapdoor_action_clear_all">Clear</string>
+    <string name="trapdoor_action_reset_hits">Reset Hits</string>
+    <string name="trapdoor_action_new_rule">New Rule</string>
+    <string name="trapdoor_action_save_rule">Save Rule</string>
+    <string name="trapdoor_action_cancel">Cancel</string>
+    <string name="trapdoor_action_edit">Edit</string>
+
+    <string name="trapdoor_label_url">URL</string>
+    <string name="trapdoor_label_method">Method</string>
+    <string name="trapdoor_label_status">Status</string>
+    <string name="trapdoor_label_source">Source</string>
+    <string name="trapdoor_label_duration">Duration</string>
+    <string name="trapdoor_label_rule">Matched Rule</string>
+    <string name="trapdoor_label_error">Error</string>
+    <string name="trapdoor_label_headers">Headers</string>
+    <string name="trapdoor_label_query">Query Params</string>
+    <string name="trapdoor_label_body">Body</string>
+    <string name="trapdoor_label_no_body">No body captured</string>
+    <string name="trapdoor_label_truncated">Truncated</string>
+    <string name="trapdoor_label_no_headers">No headers</string>
+    <string name="trapdoor_label_duration_ms">%1$d ms</string>
+    <string name="trapdoor_label_rule_hits">Hits: %1$d</string>
+    <string name="trapdoor_label_rule_priority">P%1$d</string>
+    <string name="trapdoor_label_rule_max_hits">Max %1$d</string>
+    <string name="trapdoor_label_pending">Pending</string>
+    <string name="trapdoor_label_fault_status">FAULT</string>
+
+    <string name="trapdoor_source_live">LIVE</string>
+    <string name="trapdoor_source_mocked">MOCKED</string>
+    <string name="trapdoor_source_patched">PATCHED</string>
+    <string name="trapdoor_source_fault">FAULT</string>
+
+    <string name="trapdoor_empty_rules_title">No mock rules configured</string>
+    <string name="trapdoor_empty_rules_body">Create a rule here or open any captured call and tap Live to Mock to override responses before the repository layer.</string>
+    <string name="trapdoor_rules_active_count">%1$d active</string>
+
+    <string name="trapdoor_editor_title">New Mock Rule</string>
+    <string name="trapdoor_editor_name">Rule name</string>
+    <string name="trapdoor_editor_host">Host regex (optional)</string>
+    <string name="trapdoor_editor_path">Path regex</string>
+    <string name="trapdoor_editor_kind_synthetic">Synthetic</string>
+    <string name="trapdoor_editor_kind_patch">JSON Patch</string>
+    <string name="trapdoor_editor_kind_fault">Fault</string>
+    <string name="trapdoor_editor_status_code">Status code</string>
+    <string name="trapdoor_editor_delay_ms">Delay (ms)</string>
+    <string name="trapdoor_editor_priority">Priority</string>
+    <string name="trapdoor_editor_max_hits">Max hits (optional)</string>
+    <string name="trapdoor_editor_response_body">Response body</string>
+    <string name="trapdoor_editor_patch_set">Patch set (path=value per line)</string>
+    <string name="trapdoor_editor_patch_remove">Patch remove (path per line)</string>
+    <string name="trapdoor_editor_fault_io">I/O Failure</string>
+    <string name="trapdoor_editor_fault_timeout">Timeout</string>
+    <string name="trapdoor_editor_fault_message">Fault message (optional)</string>
+    <string name="trapdoor_editor_error_status">Enter a status code between 100 and 599.</string>
+    <string name="trapdoor_editor_error_path">Enter a path regex.</string>
+
+    <string name="trapdoor_cassette_export_title">Export Captured Traffic</string>
+    <string name="trapdoor_cassette_name">Cassette name</string>
+    <string name="trapdoor_cassette_default_name">debug-flow</string>
+    <string name="trapdoor_cassette_export_btn">Generate Cassette</string>
+    <string name="trapdoor_cassette_copy_json">Copy JSON</string>
+    <string name="trapdoor_cassette_import_title">Import Cassette JSON</string>
+    <string name="trapdoor_cassette_import_hint">Paste exported cassette JSON</string>
+    <string name="trapdoor_cassette_import_btn">Load as Mock Rules</string>
+    <string name="trapdoor_cassette_loaded">%1$d cassette rules loaded</string>
+    <string name="trapdoor_cassette_export_count">%1$d captured calls ready</string>
+    <string name="trapdoor_cassette_invalid_json">Invalid cassette JSON format.</string>
+</resources>
