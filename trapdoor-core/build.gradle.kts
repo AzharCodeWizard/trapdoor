@@ -46,5 +46,9 @@ mavenPublishing {
         description.set("Lightweight Kotlin Multiplatform HTTP interception, mock rule engine, JSON patching, and cassette replay core.")
     }
     publishToMavenCentral(automaticRelease = true)
-    signAllPublications()
+    if (providers.gradleProperty("signingInMemoryKey").isPresent ||
+        providers.gradleProperty("signing.keyId").isPresent
+    ) {
+        signAllPublications()
+    }
 }

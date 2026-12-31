@@ -46,5 +46,9 @@ mavenPublishing {
         description.set("Ktor Client plugin for Trapdoor HTTP interception, live response mocking, patching, and cassette replay.")
     }
     publishToMavenCentral(automaticRelease = true)
-    signAllPublications()
+    if (providers.gradleProperty("signingInMemoryKey").isPresent ||
+        providers.gradleProperty("signing.keyId").isPresent
+    ) {
+        signAllPublications()
+    }
 }

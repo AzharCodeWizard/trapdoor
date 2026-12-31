@@ -61,5 +61,9 @@ mavenPublishing {
         description.set("Compose Multiplatform in-app HTTP inspector, mock rule editor, JSON patcher, and cassette manager for Trapdoor.")
     }
     publishToMavenCentral(automaticRelease = true)
-    signAllPublications()
+    if (providers.gradleProperty("signingInMemoryKey").isPresent ||
+        providers.gradleProperty("signing.keyId").isPresent
+    ) {
+        signAllPublications()
+    }
 }

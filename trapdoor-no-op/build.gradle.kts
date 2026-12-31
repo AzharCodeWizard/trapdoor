@@ -35,5 +35,9 @@ mavenPublishing {
         description.set("Zero-overhead release stub matching the Trapdoor Core API.")
     }
     publishToMavenCentral(automaticRelease = true)
-    signAllPublications()
+    if (providers.gradleProperty("signingInMemoryKey").isPresent ||
+        providers.gradleProperty("signing.keyId").isPresent
+    ) {
+        signAllPublications()
+    }
 }
